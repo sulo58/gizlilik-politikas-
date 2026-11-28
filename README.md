@@ -1,1 +1,0 @@
-# gizlilik-politikas-
