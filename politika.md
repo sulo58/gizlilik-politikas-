@@ -1,0 +1,1 @@
+Micup sunucuları için topluluk ve moderasyon botu. Üye kayıtlarını, karşılama mesajlarını ve profil fotoğraflı hoş geldin kartlarını yönetir. Destek talepleri, öneri ve oylama sistemi, çekilişler, rol panelleri, moderasyon araçları ve sanal seviye/coin özellikleri sunar. Komutları /yardım ile görüntüleyebilirsiniz.
